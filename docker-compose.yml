@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  hello2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "3000"
+    environment:
+      - NODE_ENV=production
